@@ -1,0 +1,75 @@
+{
+	"info": {
+		"_postman_id": "e5e04b3f-feb4-420a-911e-8f7dfc44e841",
+		"name": "Rest API dengan Golang - Udemy - Hacktiv8 Indonesia",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "36926352"
+	},
+	"item": [
+		{
+			"name": "Get All Rolls",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/sushi",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"sushi"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Single Roll",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/sushi/1",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"sushi",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": ""
+		}
+	]
+}
